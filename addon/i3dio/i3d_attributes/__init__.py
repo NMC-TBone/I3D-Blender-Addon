@@ -6,6 +6,6 @@ XML elements and writes the values; this package reads properties and checks the
 requirements without creating XML elements or changing stored values.
 """
 
-from . import light, mesh
+from . import light, mesh, object
 
-__all__ = ["light", "mesh"]
+__all__ = ["light", "mesh", "object"]

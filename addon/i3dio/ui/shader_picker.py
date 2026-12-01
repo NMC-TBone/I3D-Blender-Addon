@@ -9,8 +9,8 @@ from bpy.types import Panel
 
 from .. import __package__ as base_package
 from ..constants import I3D_MAX
-from ..utility import get_fs_data_path
-from .helper_functions import detect_fs_version, humanize_template, is_version_compatible
+from ..utility import get_fs_data_path, humanize_template
+from .helper_functions import detect_fs_version, is_version_compatible
 from .material_templates import TEMPLATES_GROUP_NAMES
 from .shader_migration_utils import migrate_material_parameters, migrate_material_textures, migrate_variation
 from .shader_parser import ShaderParameter, ShaderTexture, get_shader_dict
